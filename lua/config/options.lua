@@ -3,7 +3,7 @@
 -- Add any additional options here
 vim.cmd([[set guicursor= ]])
 
-vim.opt.relativeumber = false
+vim.opt.relativenumber = false
 vim.opt.number = true
 
 vim.cmd([[
