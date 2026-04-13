@@ -13,7 +13,7 @@ mv ~/.cache/nvim{,.bak}
 
 #Clone starter
 ``` bash
-git https://github.com/hygino82/lazy-vim-personal ~/.config/nvim
+git clone https://github.com/hygino82/lazy-vim-personal ~/.config/nvim
 ```
 
 #Windows
